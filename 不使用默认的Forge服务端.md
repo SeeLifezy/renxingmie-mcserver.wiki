@@ -7,6 +7,7 @@
 - 想升级到更新的 Forge 小版本（如 47.3.3 → 47.4.x）
 - 使用服务器托管面板，面板只支持自己安装的 Forge
 - 已有一套自己的 Forge 服务端环境，想把整合包内容迁移过去
+- 想使用混合服务端(MOD+插件)例如：[mohist](https://link.zhihu.com/?target=https%3A//url.zeruns.tech/kcmZ6)
 
 ---
 
