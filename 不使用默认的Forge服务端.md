@@ -28,7 +28,7 @@ Forge 版本与 Minecraft 版本严格对应，**不能混用**。各服务端�
 
 ---
 
-## 步骤一：下载并安装 Forge 服务端
+## 步骤一：下载并安装 Forge 服务端或其它服务端
 
 1. 前往 Forge 官方下载站：<https://files.minecraftforge.net/net/minecraftforge/forge/>
 2. 选择对应 MC 版本（如 `1.20.1`），下载 **Installer**（安装器 jar）
